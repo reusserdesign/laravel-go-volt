@@ -3,8 +3,8 @@ module github.com/reusserdesign/laravel-go-volt
 go 1.27
 
 require (
-	github.com/reusserdesign/laravel-go-livewire v0.4.0
-	go.laravel.com v0.4.0
+	github.com/reusserdesign/laravel-go-livewire v0.5.0
+	go.laravel.com v0.5.0
 )
 
 require (
